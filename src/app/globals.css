@@ -20,7 +20,11 @@
 }
 
 body {
-  background: var(--background);
+  background: #0f172a;
   color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  font-family: var(--font-geist-sans), system-ui, sans-serif;
+}
+
+html {
+  scroll-behavior: smooth;
 }
